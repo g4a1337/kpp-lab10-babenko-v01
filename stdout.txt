@@ -1,0 +1,4 @@
+ADDED: 1 | Олена Приклад | age=20 | group=204-ТН
+ADDED: 2 | Марія Демонстрація | age=19 | group=203-ТН
+UPDATED: 1 | Олена Приклад | age=21 | group=204-ТН
+CRUD, generated IDs, age validation and in-memory isolation: PASS
